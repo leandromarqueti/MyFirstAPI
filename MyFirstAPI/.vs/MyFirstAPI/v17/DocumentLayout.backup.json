@@ -1,0 +1,237 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1A11B-E40B-4C15-B284-41BC05A61129}|MyFirstAPI.csproj|c:\\users\\leand\\desktop\\estudos\\estudos rockseat\\forma\u00E7\u00E3o c#\\myfirstapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A7D1A11B-E40B-4C15-B284-41BC05A61129}|MyFirstAPI.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1A11B-E40B-4C15-B284-41BC05A61129}|MyFirstAPI.csproj|c:\\users\\leand\\desktop\\estudos\\estudos rockseat\\forma\u00E7\u00E3o c#\\myfirstapi\\communication\\requests\\requestchangepasswordjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1A11B-E40B-4C15-B284-41BC05A61129}|MyFirstAPI.csproj|solutionrelative:communication\\requests\\requestchangepasswordjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1A11B-E40B-4C15-B284-41BC05A61129}|MyFirstAPI.csproj|c:\\users\\leand\\desktop\\estudos\\estudos rockseat\\forma\u00E7\u00E3o c#\\myfirstapi\\communication\\requests\\requestupdateuserprofilejson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1A11B-E40B-4C15-B284-41BC05A61129}|MyFirstAPI.csproj|solutionrelative:communication\\requests\\requestupdateuserprofilejson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1A11B-E40B-4C15-B284-41BC05A61129}|MyFirstAPI.csproj|c:\\users\\leand\\desktop\\estudos\\estudos rockseat\\forma\u00E7\u00E3o c#\\myfirstapi\\communication\\requests\\requestregisteruserjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1A11B-E40B-4C15-B284-41BC05A61129}|MyFirstAPI.csproj|solutionrelative:communication\\requests\\requestregisteruserjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1A11B-E40B-4C15-B284-41BC05A61129}|MyFirstAPI.csproj|c:\\users\\leand\\desktop\\estudos\\estudos rockseat\\forma\u00E7\u00E3o c#\\myfirstapi\\communication\\response\\responseregisteruserjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1A11B-E40B-4C15-B284-41BC05A61129}|MyFirstAPI.csproj|solutionrelative:communication\\response\\responseregisteruserjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1A11B-E40B-4C15-B284-41BC05A61129}|MyFirstAPI.csproj|c:\\users\\leand\\desktop\\estudos\\estudos rockseat\\forma\u00E7\u00E3o c#\\myfirstapi\\controllers\\devicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1A11B-E40B-4C15-B284-41BC05A61129}|MyFirstAPI.csproj|solutionrelative:controllers\\devicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1A11B-E40B-4C15-B284-41BC05A61129}|MyFirstAPI.csproj|c:\\users\\leand\\desktop\\estudos\\estudos rockseat\\forma\u00E7\u00E3o c#\\myfirstapi\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1A11B-E40B-4C15-B284-41BC05A61129}|MyFirstAPI.csproj|solutionrelative:user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1A11B-E40B-4C15-B284-41BC05A61129}|MyFirstAPI.csproj|c:\\users\\leand\\desktop\\estudos\\estudos rockseat\\forma\u00E7\u00E3o c#\\myfirstapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1A11B-E40B-4C15-B284-41BC05A61129}|MyFirstAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1A11B-E40B-4C15-B284-41BC05A61129}|MyFirstAPI.csproj|c:\\users\\leand\\desktop\\estudos\\estudos rockseat\\forma\u00E7\u00E3o c#\\myfirstapi\\controllers\\myfirstapibasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1A11B-E40B-4C15-B284-41BC05A61129}|MyFirstAPI.csproj|solutionrelative:controllers\\myfirstapibasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1A11B-E40B-4C15-B284-41BC05A61129}|MyFirstAPI.csproj|c:\\users\\leand\\desktop\\estudos\\estudos rockseat\\forma\u00E7\u00E3o c#\\myfirstapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1A11B-E40B-4C15-B284-41BC05A61129}|MyFirstAPI.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1A11B-E40B-4C15-B284-41BC05A61129}|MyFirstAPI.csproj|c:\\users\\leand\\desktop\\estudos\\estudos rockseat\\forma\u00E7\u00E3o c#\\myfirstapi\\entities\\smartphone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1A11B-E40B-4C15-B284-41BC05A61129}|MyFirstAPI.csproj|solutionrelative:entities\\smartphone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1A11B-E40B-4C15-B284-41BC05A61129}|MyFirstAPI.csproj|c:\\users\\leand\\desktop\\estudos\\estudos rockseat\\forma\u00E7\u00E3o c#\\myfirstapi\\entities\\laptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1A11B-E40B-4C15-B284-41BC05A61129}|MyFirstAPI.csproj|solutionrelative:entities\\laptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D1A11B-E40B-4C15-B284-41BC05A61129}|MyFirstAPI.csproj|c:\\users\\leand\\desktop\\estudos\\estudos rockseat\\forma\u00E7\u00E3o c#\\myfirstapi\\entities\\device.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D1A11B-E40B-4C15-B284-41BC05A61129}|MyFirstAPI.csproj|solutionrelative:entities\\device.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-03T18:30:26.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RequestChangePasswordJson.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\Communication\\Requests\\RequestChangePasswordJson.cs",
+              "RelativeDocumentMoniker": "Communication\\Requests\\RequestChangePasswordJson.cs",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\Communication\\Requests\\RequestChangePasswordJson.cs",
+              "RelativeToolTip": "Communication\\Requests\\RequestChangePasswordJson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T18:30:17.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RequestUpdateUserProfileJson.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\Communication\\Requests\\RequestUpdateUserProfileJson.cs",
+              "RelativeDocumentMoniker": "Communication\\Requests\\RequestUpdateUserProfileJson.cs",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\Communication\\Requests\\RequestUpdateUserProfileJson.cs",
+              "RelativeToolTip": "Communication\\Requests\\RequestUpdateUserProfileJson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T18:30:22.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RequestRegisterUserJson.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\Communication\\Requests\\RequestRegisterUserJson.cs",
+              "RelativeDocumentMoniker": "Communication\\Requests\\RequestRegisterUserJson.cs",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\Communication\\Requests\\RequestRegisterUserJson.cs",
+              "RelativeToolTip": "Communication\\Requests\\RequestRegisterUserJson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T18:30:21.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ResponseRegisterUserJson.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\Communication\\Response\\ResponseRegisterUserJson.cs",
+              "RelativeDocumentMoniker": "Communication\\Response\\ResponseRegisterUserJson.cs",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\Communication\\Response\\ResponseRegisterUserJson.cs",
+              "RelativeToolTip": "Communication\\Response\\ResponseRegisterUserJson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T18:30:20.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\User.cs",
+              "RelativeDocumentMoniker": "User.cs",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\User.cs",
+              "RelativeToolTip": "User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T18:30:14.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T18:30:11.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAgwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-04T20:22:28.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MyFirstApiBaseController.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\Controllers\\MyFirstApiBaseController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MyFirstApiBaseController.cs",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\Controllers\\MyFirstApiBaseController.cs",
+              "RelativeToolTip": "Controllers\\MyFirstApiBaseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-04T20:18:55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DeviceController.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\Controllers\\DeviceController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DeviceController.cs",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\Controllers\\DeviceController.cs",
+              "RelativeToolTip": "Controllers\\DeviceController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-04T19:08:30.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Smartphone.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\Entities\\Smartphone.cs",
+              "RelativeDocumentMoniker": "Entities\\Smartphone.cs",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\Entities\\Smartphone.cs",
+              "RelativeToolTip": "Entities\\Smartphone.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-04T19:03:13.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Laptop.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\Entities\\Laptop.cs",
+              "RelativeDocumentMoniker": "Entities\\Laptop.cs",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\Entities\\Laptop.cs",
+              "RelativeToolTip": "Entities\\Laptop.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-04T19:02:58.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Device.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\Entities\\Device.cs",
+              "RelativeDocumentMoniker": "Entities\\Device.cs",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Estudos\\Estudos RockSeat\\Forma\u00E7\u00E3o C#\\MyFirstAPI\\Entities\\Device.cs",
+              "RelativeToolTip": "Entities\\Device.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-04T19:02:45.71Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
